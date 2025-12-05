@@ -1,0 +1,105 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+android/app/build/
+ios/Pods/
+*.xcworkspace
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/xcuserdata/*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+*.log
+*.plist
+
+# JetBrains IDE
+.idea/
+*.iml
+
+# Build artifacts
+build/
+dist/
+
+# React Native packager output
+.expo/
+.expo-shared/
+metro-cache/
+
+# Android-specific
+android/.gradle/
+android/.idea/
+android/local.properties
+android/app/*.keystore
+android/app/src/main/res/debug/
+android/app/src/main/res/release/
+android/app/*.cxx
+
+# Xcode-specific
+ios/build/
+ios/Pods/
+ios/*.lock
+ios/*.log
+ios/*.pbxuser
+ios/*.mode1v3
+ios/*.mode2v3
+ios/.DS_Store
+ios/xcuserdata/
+
+# Generated files
+*.map
+*.lock
+*.gz
+*.zip
+
+# Test coverage
+coverage/
+.nyc_output/
+*.spec.js
+*.test.js
+*.snap
+
+# Environment files
+.env
+.env.*.local
+
+# Debug-specific files
+*.sourcemap
+*.sourcemaps
+*.apk
+*.ipa
+
+# Media files
+*.mp4
+*.mov
+*.avi
+*.wmv
+*.flv
+*.tiff
+
+# Firebase-related
+firebase-debug.log
+GoogleService-Info.plist
+google-services.json
+
+# Misc
+*.log
+*.bak
+*.orig
+*.rej
+*.swo
+*.swp
+*.tmp
+
